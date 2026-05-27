@@ -1,0 +1,9 @@
+{
+  "appId": "com.smartlearnpro.app",
+  "appName": "\u8bed\u8109",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "http"
+  }
+}
